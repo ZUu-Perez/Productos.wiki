@@ -1,0 +1,8 @@
+PRODUCTOS
+
+* Nuestro negocio cuenta con más de 200 productos diferentes para las necesidades de nuestros clientes.
+
+ * Primero tenemos el departamento de Artículos Generales.
+  * Después esta el departamento de Limpieza
+  * Enseguida tenemos el departamento de Solventes
+  * Y por ultimo el departamento de Materiales para la construcción
